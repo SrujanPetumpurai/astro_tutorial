@@ -1,5 +1,7 @@
 ---
-
+const pageTitle = "About me";
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
 ---
 
 <html lang="en">
@@ -9,15 +11,19 @@
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>My first project with Astro</title>
+		<title>{pageTitle}</title>
 	</head>
 	<body>
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/blog">Blog</a>
+                <Header></Header>
+
 		<h1>Blog</h1>
-        <b>So my days being going good, I am learing astro. It is said to be the best when it comes to loading
+        <p>So my days being going good, I am learing astro. It is said to be the best when it comes to loading
             static web pages, hope to use it to make my portfolio website :)
-        </b>
+        </p>
+        <p>This is where I will post astro related posts</p>
+        <ul>
+            <li><a href="/posts/post1">Post 1</a></li>
+        </ul>
+		<Footer/>
 	</body>
 </html>
